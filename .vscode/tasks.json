@@ -1,0 +1,26 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Delete All Local Branches (except main)",
+			"type": "shell",
+			"command": "powershell.exe",
+			"args": [
+				"-EncodedCommand",
+				"ZwBpAHQAIABjAGgAZQBjAGsAbwB1AHQAIABtAGEAaQBuADsAIABnAGkAdAAgAGIAcgBhAG4AYwBoACAAfAAgAFcAaABlAHIAZQAtAE8AYgBqAGUAYwB0ACAAewAgACQAXwAgAC0AbgBvAHQAbQBhAHQAYwBoACAAJwBtAGEAaQBuACcAIAB9ACAAfAAgAEYAbwByAEUAYQBjAGgALQBPAGIAagBlAGMAdAAgAHsAIABnAGkAdAAgAGIAcgBhAG4AYwBoACAALQBEACAAJABfAC4AVAByAGkAbQAoACkAIAB9AA=="
+			],
+			"group": "build",
+			"problemMatcher": [],
+			"isBackground": false,
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "shared",
+				"showReuseMessage": false,
+				"clear": false,
+				"close": true
+			}
+		}
+	]
+}
